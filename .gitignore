@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+.pytest_cache/ss
